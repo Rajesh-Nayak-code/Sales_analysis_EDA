@@ -24,7 +24,7 @@ The project demonstrates essential data analysis techniques using Pandas and dat
 
 ├── sales.csv
 
-├── main.py
+├── sales.py
 
 ## Analysis Performed
 
