@@ -1,0 +1,13 @@
+Order_ID,Category,Sub_Category,Region,Sales,Profit,Quantity
+1001,Electronics,Laptop,North,45000,8000,2
+1002,Books,Novel,South,1200,300,5
+1003,Clothing,Tshirt,East,3500,900,8
+1004,Electronics,Mobile,West,55000,12000,3
+1005,Books,Education,North,1800,400,4
+1006,Clothing,Jeans,South,4200,1100,6
+1007,Electronics,Laptop,East,38000,6500,2
+1008,Books,Novel,West,2200,500,6
+1009,Clothing,Tshirt,North,5000,1400,10
+1010,Electronics,Mobile,South,60000,15000,4
+1011,Books,Education,East,2500,600,5
+1012,Clothing,Jeans,West,4800,1300,7
