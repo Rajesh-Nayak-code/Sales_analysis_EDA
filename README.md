@@ -23,6 +23,7 @@ The project demonstrates essential data analysis techniques using Pandas and dat
 ## Project Structure
 
 ├── sales.csv
+
 ├── main.py
 
 ## Analysis Performed
